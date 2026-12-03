@@ -37,11 +37,16 @@ the project itself, see [elex.is](https://elex.is/).
 
 ## Funding
 
-ELEXAI is funded by the European Union under Horizon Europe, grant agreement
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/eu-co-funded-neg.png">
+  <img src="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/eu-co-funded-pos.png" alt="Co-funded by the European Union" width="300">
+</picture>
+
+ELEXAI is co-funded by the European Union under Horizon Europe, grant agreement
 No 101293013 (HORIZON-INFRA-2025-01-DEV-03). It is coordinated by the
 [Jožef Stefan Institute](https://www.ijs.si/).
 
-Views and opinions expressed are those of the authors only and do not
+Views and opinions expressed are however those of the author(s) only and do not
 necessarily reflect those of the European Union or the European Research
-Executive Agency. Neither the European Union nor the granting authority can be
-held responsible for them.
+Executive Agency (REA). Neither the European Union nor the granting authority
+can be held responsible for them.
