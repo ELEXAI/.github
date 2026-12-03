@@ -50,3 +50,13 @@ Views and opinions expressed are however those of the author(s) only and do not
 necessarily reflect those of the European Union or the European Research
 Executive Agency (REA). Neither the European Union nor the granting authority
 can be held responsible for them.
+
+## Acknowledgements
+
+ELEXAI continues the work of
+[ELEXIS – European Lexicographic Infrastructure](https://cordis.europa.eu/project/id/731015)
+(2018–2022), funded by the European Union's Horizon 2020 research and
+innovation programme under grant agreement No 731015. ELEXAI builds on the
+infrastructure, tools and community that ELEXIS established, including
+[Elexifier](https://github.com/elexis-eu/elexifier) and the other repositories of
+[elexis-eu](https://github.com/elexis-eu).
