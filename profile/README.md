@@ -1,39 +1,57 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/elexai-logo-neg.png">
-  <img src="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/elexai-logo-pos.png" alt="ELEXAI logo" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elexis-eu/.github/main/profile/images/elexai-logo-neg.png">
+  <img src="https://raw.githubusercontent.com/elexis-eu/.github/main/profile/images/elexai-logo-pos.png" alt="ELEXAI logo" width="420">
 </picture>
 
-# ELEXAI – European Lexicographic Infrastructure for Artificial Intelligence
+# ELEXIS and ELEXAI – European Lexicographic Infrastructure
 
-ELEXAI is a Horizon Europe project (June 2026 – May 2029) that rebuilds the
-European Lexicographic Infrastructure ([ELEXIS](https://elex.is/)) around large
-language models. It works in both directions: it uses high-quality dictionary
-data to make LLMs better at understanding words and their meanings, and it uses
-LLMs to make dictionaries easier to convert, link and edit.
+This organization holds the open-source code of the European Lexicographic
+Infrastructure: the tools built in [ELEXIS](https://cordis.europa.eu/project/id/731015)
+(2018–2022) and in its successor, ELEXAI (2026–2029).
 
-🌐 [elex.is](https://elex.is/) · 📄 [CORDIS fact sheet](https://cordis.europa.eu/project/id/101293013)
+**ELEXAI** (European Lexicographic Infrastructure for Artificial Intelligence) is a
+Horizon Europe project (June 2026 – May 2029) that rebuilds the infrastructure
+around large language models. It works in both directions: it uses high-quality
+dictionary data to make LLMs better at understanding words and their meanings,
+and it uses LLMs to make dictionaries easier to convert, link and edit.
 
-## What we are building
+🌐 [elex.is](https://elex.is/) · 📄 [ELEXAI on CORDIS](https://cordis.europa.eu/project/id/101293013) · 📄 [ELEXIS on CORDIS](https://cordis.europa.eu/project/id/731015)
 
-This organization holds the open-source code for the ELEXAI tool ecosystem. It
-aims to be one set of services that work together and share sign-in and a
-common dictionary graph:
+## What ELEXAI is building
+
+One set of services that work together and share sign-in and a common
+dictionary graph:
 
 | Component | What it does | Status |
 | --- | --- | --- |
 | **Dictionary conversion** ([Elexifier](https://github.com/elexis-eu/elexifier)) | Converts legacy XML and PDF dictionaries to [DMLex](https://docs.oasis-open.org/lexidma/dmlex/v1.0/dmlex-v1.0.html) XML, JSON and RDF, later through a chat interface | Being extended from ELEXIS |
-| **Linking** ([LinkingTK](https://github.com/ELEXAI/linkingtk), [NAISC](https://github.com/insight-centre/naisc)) | Aligns senses and entries across dictionaries and languages, links entities, disambiguates word senses | In development |
+| **Linking** ([LinkingTK](https://github.com/elexis-eu/linkingtk), [NAISC](https://github.com/insight-centre/naisc)) | Aligns senses and entries across dictionaries and languages, links entities, disambiguates word senses | In development |
 | **Central dictionary graph** ([kg.elex.is](https://kg.elex.is/)) | A multilingual Wikibase of DMLex-compatible dictionary data, mapped to Wikidata and OntoLex-Lemon | In development |
-| **Dictionary editing** ([Lexonomy](https://www.lexonomy.eu/)) | DMLex support and LLM-assisted features in the Lexonomy editor | In development |
-| **Single entry point** | One portal to all services and the dictionary graph | Planned |
+| **Dictionary editing** ([Lexonomy](https://github.com/elexis-eu/lexonomy), [lexonomy.elex.is](https://lexonomy.elex.is/)) | DMLex support and LLM-assisted features in the Lexonomy editor | In development |
+| **Single entry point** | One portal to all services and the dictionary graph, with single sign-on | In development |
 
 ## Repositories
 
+**ELEXAI**
+
 | Repository | Description |
 | --- | --- |
-| [linkingtk](https://github.com/ELEXAI/linkingtk) | Python toolkit for entity alignment, entity linking, word sense disambiguation and word sense alignment, with a REST server. ELEXAI fork of [TeangaNLP/linkingtk](https://github.com/TeangaNLP/linkingtk). |
+| [linkingtk](https://github.com/elexis-eu/linkingtk) | Toolkit for entity alignment, entity linking, word sense disambiguation and word sense alignment, with a REST server. Fork of [TeangaNLP/linkingtk](https://github.com/TeangaNLP/linkingtk). |
+| [elexai-auth](https://github.com/elexis-eu/elexai-auth) | Single sign-on for ELEXAI services: token validation for Python, PHP and MediaWiki |
 
-More components will be added here as they are developed.
+**From ELEXIS**
+
+| Repository | Description |
+| --- | --- |
+| [elexifier](https://github.com/elexis-eu/elexifier), [elexifier-api](https://github.com/elexis-eu/elexifier-api), [elexifier-pdf](https://github.com/elexis-eu/elexifier-pdf) | Dictionary conversion |
+| [lexonomy](https://github.com/elexis-eu/lexonomy) | Cloud-based, open-source system for writing and publishing dictionaries |
+| [dictionary-service](https://github.com/elexis-eu/dictionary-service), [elexis-rest](https://github.com/elexis-eu/elexis-rest) | The ELEXIS REST dictionary service and its schemas |
+| [tei2ontolex](https://github.com/elexis-eu/tei2ontolex), [ontolex2tei](https://github.com/elexis-eu/ontolex2tei) | Conversion between TEI and OntoLex |
+| [MWSA](https://github.com/elexis-eu/MWSA) | Datasets for the Monolingual Word Sense Alignment task |
+| [edie](https://github.com/elexis-eu/edie) | ELEXIS Dictionary Evaluator |
+| [ocd](https://github.com/elexis-eu/ocd), [word-games](https://github.com/elexis-eu/word-games), [CrossTheWord](https://github.com/elexis-eu/CrossTheWord) | Dictionary drafting (One-Click Dictionary) and crowdsourcing apps |
+
+See [all repositories](https://github.com/orgs/elexis-eu/repositories) for the rest.
 
 ## Contributing
 
@@ -43,8 +61,8 @@ the project itself, see [elex.is](https://elex.is/).
 ## Funding
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/eu-co-funded-neg.png">
-  <img src="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/eu-co-funded-pos.png" alt="Co-funded by the European Union" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elexis-eu/.github/main/profile/images/eu-co-funded-neg.png">
+  <img src="https://raw.githubusercontent.com/elexis-eu/.github/main/profile/images/eu-co-funded-pos.png" alt="Co-funded by the European Union" width="300">
 </picture>
 
 ELEXAI is co-funded by the European Union under Horizon Europe, grant agreement
@@ -58,10 +76,7 @@ can be held responsible for them.
 
 ## Acknowledgements
 
-ELEXAI continues the work of
-[ELEXIS – European Lexicographic Infrastructure](https://cordis.europa.eu/project/id/731015)
-(2018–2022), funded by the European Union's Horizon 2020 research and
-innovation programme under grant agreement No 731015. ELEXAI builds on the
-infrastructure, tools and community that ELEXIS established, including
-[Elexifier](https://github.com/elexis-eu/elexifier) and the other repositories of
-[elexis-eu](https://github.com/elexis-eu).
+ELEXIS – European Lexicographic Infrastructure (2018–2022) was funded by the
+European Union's Horizon 2020 research and innovation programme under grant
+agreement No 731015. ELEXAI builds on the infrastructure, tools and community
+that ELEXIS established.
