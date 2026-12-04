@@ -26,7 +26,7 @@ dictionary graph:
 | --- | --- | --- |
 | **Dictionary conversion** ([Elexifier](https://github.com/elexis-eu/elexifier)) | Converts legacy XML and PDF dictionaries to [DMLex](https://docs.oasis-open.org/lexidma/dmlex/v1.0/dmlex-v1.0.html) XML, JSON and RDF, later through a chat interface | Being extended from ELEXIS |
 | **Linking** ([LinkingTK](https://github.com/elexis-eu/linkingtk), [NAISC](https://github.com/insight-centre/naisc)) | Aligns senses and entries across dictionaries and languages, links entities, disambiguates word senses | In development |
-| **Central dictionary graph** ([kg.elex.is](https://kg.elex.is/)) | A multilingual Wikibase of DMLex-compatible dictionary data, mapped to Wikidata and OntoLex-Lemon | In development |
+| **Central dictionary graph** ([kg.elex.is](https://kg.elex.is/), [code](https://github.com/gremid/kg.elex.is)) | A multilingual Wikibase of DMLex-compatible dictionary data, mapped to Wikidata and OntoLex-Lemon | In development |
 | **Dictionary editing** ([Lexonomy](https://github.com/elexis-eu/lexonomy), [lexonomy.elex.is](https://lexonomy.elex.is/)) | DMLex support and LLM-assisted features in the Lexonomy editor | In development |
 | **Single entry point** | One portal to all services and the dictionary graph, with single sign-on | In development |
 
@@ -52,6 +52,13 @@ dictionary graph:
 | [ocd](https://github.com/elexis-eu/ocd), [word-games](https://github.com/elexis-eu/word-games), [CrossTheWord](https://github.com/elexis-eu/CrossTheWord) | Dictionary drafting (One-Click Dictionary) and crowdsourcing apps |
 
 See [all repositories](https://github.com/orgs/elexis-eu/repositories) for the rest.
+
+**Elsewhere**
+
+| Repository | Description |
+| --- | --- |
+| [gremid/kg.elex.is](https://github.com/gremid/kg.elex.is) | Setup of the central dictionary graph, the Wikibase at [kg.elex.is](https://kg.elex.is/) |
+| [insight-centre/naisc](https://github.com/insight-centre/naisc) | NAISC, the linking system behind LinkingTK |
 
 ## Contributing
 
