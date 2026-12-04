@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/elexai-logo-neg.png">
+  <img src="https://raw.githubusercontent.com/ELEXAI/.github/main/profile/images/elexai-logo-pos.png" alt="ELEXAI logo" width="420">
+</picture>
+
 # ELEXAI – European Lexicographic Infrastructure for Artificial Intelligence
 
 ELEXAI is a Horizon Europe project (June 2026 – May 2029) that rebuilds the
